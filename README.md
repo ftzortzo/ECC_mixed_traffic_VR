@@ -1,1 +1,1 @@
-# ECC_mixed_traffic_VR
+# The site is currently down because both the open-source code and the setup instructions will be made available shortly through the MathWorks blog. In the meantime, please contact ft253@cornell.edu to request the setup instructions.
